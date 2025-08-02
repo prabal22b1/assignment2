@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles1.css">
+    
+</head>
+<body>
+    <div class="flex-con">
+        <form>
+            <label for="fnum">First Number:</label> 
+            <input type="text" id="fnum" name="fnum"><br><br>
+            <label for="snum">Second Number:</label> 
+            <input type="text" id="snum" name="snum"><br><br>
+            <div class="flex">
+                <button type="button" onclick="processNum('add')" id="add">Add</button>
+                <button type="button" onclick="processNum('sub')" id="sub">Subtract</button>
+                <button type="button" onclick="processNum('multi')" id="multi">Multiply</button>
+            </div>
+          </form>
+          <div id="result"></div>
+          <script src="calc.js"></script>
+    </div>
+      
+</body>
+</html>
